@@ -1,0 +1,612 @@
+[
+  {
+    "id": "1761937627.267266",
+    "text": "Okay",
+    "timestamp": "2025-11-01T00:37:07.267266",
+    "top_emotion": "approval",
+    "score": 0.6112788915634155,
+    "polarity": 0.9,
+    "full_analysis": [
+      {
+        "label": "approval",
+        "score": 0.6112788915634155
+      },
+      {
+        "label": "neutral",
+        "score": 0.3033274710178375
+      },
+      {
+        "label": "realization",
+        "score": 0.016748959198594093
+      },
+      {
+        "label": "annoyance",
+        "score": 0.006429838947951794
+      },
+      {
+        "label": "gratitude",
+        "score": 0.005813284311443567
+      },
+      {
+        "label": "excitement",
+        "score": 0.00416698819026351
+      },
+      {
+        "label": "admiration",
+        "score": 0.003958019427955151
+      },
+      {
+        "label": "joy",
+        "score": 0.0035213648807257414
+      },
+      {
+        "label": "curiosity",
+        "score": 0.003398069879040122
+      },
+      {
+        "label": "confusion",
+        "score": 0.003053512889891863
+      },
+      {
+        "label": "disapproval",
+        "score": 0.0027954489924013615
+      },
+      {
+        "label": "optimism",
+        "score": 0.0026369509287178516
+      },
+      {
+        "label": "relief",
+        "score": 0.0023224411997944117
+      },
+      {
+        "label": "caring",
+        "score": 0.0019555664621293545
+      },
+      {
+        "label": "love",
+        "score": 0.0016381893074139953
+      },
+      {
+        "label": "surprise",
+        "score": 0.0014316453598439693
+      },
+      {
+        "label": "amusement",
+        "score": 0.00132609938737005
+      },
+      {
+        "label": "anger",
+        "score": 0.0013115854235365987
+      },
+      {
+        "label": "disgust",
+        "score": 0.001281619188375771
+      },
+      {
+        "label": "sadness",
+        "score": 0.0012471521040424705
+      },
+      {
+        "label": "disappointment",
+        "score": 0.0012178185861557722
+      },
+      {
+        "label": "desire",
+        "score": 0.0008753776201047003
+      },
+      {
+        "label": "fear",
+        "score": 0.0008334411541000009
+      },
+      {
+        "label": "pride",
+        "score": 0.0007162927067838609
+      },
+      {
+        "label": "embarrassment",
+        "score": 0.0005180118605494499
+      },
+      {
+        "label": "nervousness",
+        "score": 0.0005160904838703573
+      },
+      {
+        "label": "grief",
+        "score": 0.00031425306224264205
+      },
+      {
+        "label": "remorse",
+        "score": 0.00031281530391424894
+      }
+    ]
+  },
+  {
+    "id": "1761937632.367202",
+    "text": "not too good",
+    "timestamp": "2025-11-01T00:37:12.367202",
+    "top_emotion": "disapproval",
+    "score": 0.7190203666687012,
+    "polarity": 0.1,
+    "full_analysis": [
+      {
+        "label": "disapproval",
+        "score": 0.7190203666687012
+      },
+      {
+        "label": "disappointment",
+        "score": 0.15734657645225525
+      },
+      {
+        "label": "annoyance",
+        "score": 0.09786249697208405
+      },
+      {
+        "label": "neutral",
+        "score": 0.05922995135188103
+      },
+      {
+        "label": "disgust",
+        "score": 0.05798780545592308
+      },
+      {
+        "label": "approval",
+        "score": 0.01687462255358696
+      },
+      {
+        "label": "anger",
+        "score": 0.010689516551792622
+      },
+      {
+        "label": "sadness",
+        "score": 0.010518509894609451
+      },
+      {
+        "label": "confusion",
+        "score": 0.008819866925477982
+      },
+      {
+        "label": "realization",
+        "score": 0.006721352692693472
+      },
+      {
+        "label": "admiration",
+        "score": 0.004967922810465097
+      },
+      {
+        "label": "embarrassment",
+        "score": 0.004904183559119701
+      },
+      {
+        "label": "love",
+        "score": 0.004265906754881144
+      },
+      {
+        "label": "optimism",
+        "score": 0.0027471287176012993
+      },
+      {
+        "label": "curiosity",
+        "score": 0.002288921270519495
+      },
+      {
+        "label": "caring",
+        "score": 0.002108613960444927
+      },
+      {
+        "label": "surprise",
+        "score": 0.002078551799058914
+      },
+      {
+        "label": "desire",
+        "score": 0.0020362157374620438
+      },
+      {
+        "label": "gratitude",
+        "score": 0.0019851038232445717
+      },
+      {
+        "label": "remorse",
+        "score": 0.001849677413702011
+      },
+      {
+        "label": "fear",
+        "score": 0.0018230834975838661
+      },
+      {
+        "label": "amusement",
+        "score": 0.001485563232563436
+      },
+      {
+        "label": "excitement",
+        "score": 0.0014764175284653902
+      },
+      {
+        "label": "joy",
+        "score": 0.0011824470711871982
+      },
+      {
+        "label": "nervousness",
+        "score": 0.000975971226580441
+      },
+      {
+        "label": "relief",
+        "score": 0.0007862347993068397
+      },
+      {
+        "label": "grief",
+        "score": 0.0006200721254572272
+      },
+      {
+        "label": "pride",
+        "score": 0.0003332565538585186
+      }
+    ]
+  },
+  {
+    "id": "1761937704.906448",
+    "text": "very happy",
+    "timestamp": "2025-11-01T00:38:24.906448",
+    "top_emotion": "joy",
+    "score": 0.8943989276885986,
+    "polarity": 0.9,
+    "full_analysis": [
+      {
+        "label": "joy",
+        "score": 0.8943989276885986
+      },
+      {
+        "label": "neutral",
+        "score": 0.028715815395116806
+      },
+      {
+        "label": "admiration",
+        "score": 0.023375874385237694
+      },
+      {
+        "label": "excitement",
+        "score": 0.023283300921320915
+      },
+      {
+        "label": "relief",
+        "score": 0.02144666574895382
+      },
+      {
+        "label": "approval",
+        "score": 0.02089005336165428
+      },
+      {
+        "label": "gratitude",
+        "score": 0.01905061863362789
+      },
+      {
+        "label": "love",
+        "score": 0.015924876555800438
+      },
+      {
+        "label": "caring",
+        "score": 0.014889346435666084
+      },
+      {
+        "label": "amusement",
+        "score": 0.009993057698011398
+      },
+      {
+        "label": "optimism",
+        "score": 0.007305654231458902
+      },
+      {
+        "label": "annoyance",
+        "score": 0.005935042630881071
+      },
+      {
+        "label": "realization",
+        "score": 0.0052911932580173016
+      },
+      {
+        "label": "disapproval",
+        "score": 0.004865928087383509
+      },
+      {
+        "label": "pride",
+        "score": 0.004301096778362989
+      },
+      {
+        "label": "sadness",
+        "score": 0.004099579062312841
+      },
+      {
+        "label": "confusion",
+        "score": 0.003769927192479372
+      },
+      {
+        "label": "anger",
+        "score": 0.003504254389554262
+      },
+      {
+        "label": "desire",
+        "score": 0.0025792953092604876
+      },
+      {
+        "label": "curiosity",
+        "score": 0.0020879781804978848
+      },
+      {
+        "label": "disappointment",
+        "score": 0.001962869893759489
+      },
+      {
+        "label": "surprise",
+        "score": 0.0017407550476491451
+      },
+      {
+        "label": "nervousness",
+        "score": 0.00164568773470819
+      },
+      {
+        "label": "grief",
+        "score": 0.0010980891529470682
+      },
+      {
+        "label": "remorse",
+        "score": 0.001053659594617784
+      },
+      {
+        "label": "fear",
+        "score": 0.0008642610046081245
+      },
+      {
+        "label": "embarrassment",
+        "score": 0.0008553540101274848
+      },
+      {
+        "label": "disgust",
+        "score": 0.000683762424159795
+      }
+    ]
+  },
+  {
+    "id": "1761937892.158115",
+    "text": "i DONT KNOW",
+    "timestamp": "2025-11-01T00:41:32.158115",
+    "top_emotion": "confusion",
+    "score": 0.8357684016227722,
+    "polarity": 0.5,
+    "full_analysis": [
+      {
+        "label": "confusion",
+        "score": 0.8357684016227722
+      },
+      {
+        "label": "neutral",
+        "score": 0.25313031673431396
+      },
+      {
+        "label": "disapproval",
+        "score": 0.06552883237600327
+      },
+      {
+        "label": "realization",
+        "score": 0.027109619230031967
+      },
+      {
+        "label": "annoyance",
+        "score": 0.02207929641008377
+      },
+      {
+        "label": "curiosity",
+        "score": 0.019988732412457466
+      },
+      {
+        "label": "approval",
+        "score": 0.012463045306503773
+      },
+      {
+        "label": "surprise",
+        "score": 0.0107583561912179
+      },
+      {
+        "label": "disappointment",
+        "score": 0.009804950095713139
+      },
+      {
+        "label": "anger",
+        "score": 0.0068497988395392895
+      },
+      {
+        "label": "fear",
+        "score": 0.004302918445318937
+      },
+      {
+        "label": "optimism",
+        "score": 0.004052020609378815
+      },
+      {
+        "label": "disgust",
+        "score": 0.0034193741157650948
+      },
+      {
+        "label": "embarrassment",
+        "score": 0.0029152645729482174
+      },
+      {
+        "label": "joy",
+        "score": 0.0027307746931910515
+      },
+      {
+        "label": "love",
+        "score": 0.002699814969673753
+      },
+      {
+        "label": "sadness",
+        "score": 0.0025293577928096056
+      },
+      {
+        "label": "gratitude",
+        "score": 0.002524967072531581
+      },
+      {
+        "label": "excitement",
+        "score": 0.0024481196887791157
+      },
+      {
+        "label": "nervousness",
+        "score": 0.002292637713253498
+      },
+      {
+        "label": "admiration",
+        "score": 0.0020571239292621613
+      },
+      {
+        "label": "amusement",
+        "score": 0.0019179782830178738
+      },
+      {
+        "label": "caring",
+        "score": 0.001507521141320467
+      },
+      {
+        "label": "remorse",
+        "score": 0.0013983704848214984
+      },
+      {
+        "label": "desire",
+        "score": 0.0013371334644034505
+      },
+      {
+        "label": "relief",
+        "score": 0.0006452890229411423
+      },
+      {
+        "label": "grief",
+        "score": 0.000548275129403919
+      },
+      {
+        "label": "pride",
+        "score": 0.0003392930666450411
+      }
+    ]
+  },
+  {
+    "id": "1761937896.265223",
+    "text": "I am sad",
+    "timestamp": "2025-11-01T00:41:36.265223",
+    "top_emotion": "sadness",
+    "score": 0.9104166626930237,
+    "polarity": 0.1,
+    "full_analysis": [
+      {
+        "label": "sadness",
+        "score": 0.9104166626930237
+      },
+      {
+        "label": "disappointment",
+        "score": 0.06846526265144348
+      },
+      {
+        "label": "grief",
+        "score": 0.03181028366088867
+      },
+      {
+        "label": "neutral",
+        "score": 0.026156943291425705
+      },
+      {
+        "label": "remorse",
+        "score": 0.020741861313581467
+      },
+      {
+        "label": "annoyance",
+        "score": 0.011246182955801487
+      },
+      {
+        "label": "realization",
+        "score": 0.01070040836930275
+      },
+      {
+        "label": "caring",
+        "score": 0.009348005056381226
+      },
+      {
+        "label": "approval",
+        "score": 0.008505060337483883
+      },
+      {
+        "label": "love",
+        "score": 0.007716427091509104
+      },
+      {
+        "label": "admiration",
+        "score": 0.007372341118752956
+      },
+      {
+        "label": "disapproval",
+        "score": 0.00708762789145112
+      },
+      {
+        "label": "anger",
+        "score": 0.006395332049578428
+      },
+      {
+        "label": "joy",
+        "score": 0.005612893961369991
+      },
+      {
+        "label": "amusement",
+        "score": 0.005573525559157133
+      },
+      {
+        "label": "nervousness",
+        "score": 0.004651421681046486
+      },
+      {
+        "label": "disgust",
+        "score": 0.00463155098259449
+      },
+      {
+        "label": "curiosity",
+        "score": 0.004111076705157757
+      },
+      {
+        "label": "desire",
+        "score": 0.0038776907604187727
+      },
+      {
+        "label": "fear",
+        "score": 0.003653337014839053
+      },
+      {
+        "label": "gratitude",
+        "score": 0.0034208635333925486
+      },
+      {
+        "label": "confusion",
+        "score": 0.0026301974430680275
+      },
+      {
+        "label": "surprise",
+        "score": 0.0025329492054879665
+      },
+      {
+        "label": "optimism",
+        "score": 0.0024612117558717728
+      },
+      {
+        "label": "embarrassment",
+        "score": 0.0020719042513519526
+      },
+      {
+        "label": "relief",
+        "score": 0.0018372141057625413
+      },
+      {
+        "label": "excitement",
+        "score": 0.0018270740984007716
+      },
+      {
+        "label": "pride",
+        "score": 0.00043052752153016627
+      }
+    ]
+  }
+]

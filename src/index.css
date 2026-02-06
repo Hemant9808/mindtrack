@@ -1,0 +1,128 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Inter:wght@300;400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 260 20% 98%;
+    --foreground: 260 10% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 260 10% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 260 10% 15%;
+
+    --primary: 260 80% 60%;
+    --primary-foreground: 0 0% 98%;
+
+    --secondary: 220 70% 65%;
+    --secondary-foreground: 0 0% 98%;
+
+    --accent: 190 80% 50%;
+    --accent-foreground: 0 0% 98%;
+
+    --muted: 260 10% 90%;
+    --muted-foreground: 260 10% 40%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 260 20% 90%;
+    --input: 260 20% 90%;
+    --ring: 260 80% 60%;
+
+    --radius: 0.75rem;
+  }
+
+  .dark {
+    --background: 260 30% 10%;
+    --foreground: 260 10% 95%;
+
+    --card: 260 30% 15%;
+    --card-foreground: 260 10% 95%;
+
+    --popover: 260 30% 15%;
+    --popover-foreground: 260 10% 95%;
+
+    --primary: 260 70% 60%;
+    --primary-foreground: 0 0% 98%;
+
+    --secondary: 220 70% 55%;
+    --secondary-foreground: 0 0% 98%;
+
+    --accent: 190 80% 50%;
+    --accent-foreground: 0 0% 98%;
+
+    --muted: 260 20% 20%;
+    --muted-foreground: 260 10% 70%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 260 20% 20%;
+    --input: 260 20% 20%;
+    --ring: 260 70% 60%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-inter;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-poppins font-medium;
+  }
+}
+
+@layer components {
+  .gradient-card {
+    @apply bg-gradient-to-br from-white to-muted/50 dark:from-card dark:to-muted/20 backdrop-blur-sm;
+  }
+  
+  .glassmorphism {
+    @apply bg-white/20 dark:bg-white/10 backdrop-blur-md border border-white/30 dark:border-white/20;
+  }
+
+  .animated-gradient-border {
+    @apply relative rounded-xl overflow-hidden;
+  }
+
+  .animated-gradient-border::before {
+    content: "";
+    @apply absolute inset-0 rounded-xl p-[2px] bg-gradient-to-r from-primary via-secondary to-accent animate-gradient-x -z-10;
+  }
+
+  @keyframes gradient-x {
+    0% {
+      background-position: 0% 50%;
+    }
+    50% {
+      background-position: 100% 50%;
+    }
+    100% {
+      background-position: 0% 50%;
+    }
+  }
+
+  .animate-gradient-x {
+    animation: gradient-x 6s ease infinite;
+    background-size: 200% 200%;
+  }
+}
+
+.font-poppins {
+  font-family: 'Poppins', sans-serif;
+}
+
+.font-inter {
+  font-family: 'Inter', sans-serif;
+}
